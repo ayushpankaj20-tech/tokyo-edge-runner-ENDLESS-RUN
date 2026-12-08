@@ -17,6 +17,20 @@ Smoothness maps (Generated/Textures/*_MetallicSmoothness.png) are computed by th
 ambientCG roughness/metalness maps: same CC0 licence, no new artwork.
 
 <b>MUSIC</b>
+
+MAIN MUSIC: "NO SIGNAL 2 (SLOWED)" BY JUGGSI & KYRA
+Track: no signal 2 (Slowed), from the release *no signal 2*
+Artists: juggsi & kyra (YouTube: *juggsi - Topic*)
+Used for: MAIN MUSIC on the menu and in runs
+Rights: All rights belong to juggsi & kyra. Used with full credit in a free, non-commercial portfolio game; not sold, not redistributed in this repository. Go listen to the original and support the artists.
+
+HOLOGRAM VOICE LINES
+The hologram girl's short voice lines (when she appears and vanishes) are vocal clips cut from existing
+recordings. The voice belongs to its original owner / artist, and all rights are theirs. They are used only
+as short clips in this free, non-commercial portfolio game, are not included in this repository, and will be
+removed on request.
+
+FREE MUSIC (CC0)
 Virtual Rush (loop)  -  vitalezzz / OpenGameArt, https://opengameart.org/content/virtual-rush  -  CC0  -  Gameplay music
 Space City  -  MintoDog / OpenGameArt, https://opengameart.org/content/space-city  -  CC0  -  Menu music
 
@@ -30,8 +44,9 @@ Impact Sounds  -  Kenney, https://kenney.nl (Impact Sounds)  -  CC0  -  Landing,
 Orbitron  -  Matt McInerney / Google Fonts, https://fonts.google.com/specimen/Orbitron  -  SIL Open Font License 1.1
 
 <b>YOUR OWN MUSIC (OPTIONAL)</b>
-Tracks dropped into Assets/_Project/UserMusic/ replace the menu/game music above. They are excluded from the
-public repository. If you use one in a shared build, credit the artist here.
+Tracks dropped into Assets/_Project/UserMusic/ become the MAIN MUSIC and the hologram voice. They are excluded
+from the public repository (this is why a fresh clone plays only the CC0 music). If you use one in a shared build,
+credit the artist here, as above.
 
 <b>ENGINE</b>
 Made with Unity 6 (Universal Render Pipeline, Input System).

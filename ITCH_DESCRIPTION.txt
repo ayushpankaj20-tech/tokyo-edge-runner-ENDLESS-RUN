@@ -41,10 +41,17 @@ Game design, code and direction: Ayush Pankaj - https://github.com/ayushpankaj20
 Characters
 - Free 3 Cyberpunk Sprites Pixel Art (YANAGI, PUNK, CYBORG and the hologram) by CraftPix.net - CraftPix free licence - https://craftpix.net/freebies/
 
-Music
+MAIN MUSIC
+*** "no signal 2 (Slowed)" by JUGGSI & KYRA ***
+The main music on the menu and in runs. All rights belong to juggsi & kyra.
+Find it on YouTube: "juggsi - Topic". Go listen to the original and support the artists!
+
+HOLOGRAM VOICE
+The hologram girl's voice lines are short clips from existing vocal recordings. The voice belongs to its original owner/artist and all rights are theirs. Used only as short clips in this free, non-commercial game; removed on request.
+
+Other music
 - "Virtual Rush" (side music in runs) by vitalezzz - CC0 - https://opengameart.org/content/virtual-rush
 - "Space City" (side music on the menu) by MintoDog - CC0 - https://opengameart.org/content/space-city
-- "No Signal 2 (Slowed)" (main music) and the hologram voice lines: all rights belong to their original artists
 
 Sound effects
 - Interface Sounds, Sci-fi Sounds, Digital Audio and Impact Sounds by Kenney - CC0 - https://kenney.nl

@@ -631,16 +631,29 @@ namespace Runner
             new CreditEntry("SHANGHAI BUND HDRI", "Greg Zaal / Poly Haven", "CC0", "Night sky and reflections", Green),
         };
 
-        /// <summary>Page 2: sound, type and tools.</summary>
-        static readonly CreditEntry[] CreditsSound =
+        static readonly Color Coral = new Color(1f, 0.45f, 0.35f);
+
+        /// <summary>Page 2: the music and the voice, under the big MAIN MUSIC card.</summary>
+        static readonly CreditEntry[] CreditsMusic =
         {
-            new CreditEntry("VIRTUAL RUSH", "vitalezzz / OpenGameArt", "CC0", "Run music", Cyan),
-            new CreditEntry("SPACE CITY", "MintoDog / OpenGameArt", "CC0", "Menu music", Magenta),
+            new CreditEntry("HOLOGRAM VOICE LINES", "Original voice owner / artist", "All rights theirs", "Her lines when she appears and vanishes", Coral),
+            new CreditEntry("VIRTUAL RUSH", "vitalezzz / OpenGameArt", "CC0", "Side music in runs", Cyan),
+            new CreditEntry("SPACE CITY", "MintoDog / OpenGameArt", "CC0", "Side music on the menu", Magenta),
             new CreditEntry("SOUND EFFECTS", "Kenney", "CC0", "Interface, Sci-fi, Digital Audio, Impact packs", Gold),
-            new CreditEntry("ORBITRON FONT", "Matt McInerney", "SIL Open Font License 1.1", "All the text", Green),
-            new CreditEntry("EXTRA MUSIC + VOICE", "Picked by Ayush Pankaj", "All rights: original artists", "No Signal 2 (Slowed), hologram lines", new Color(1f, 0.45f, 0.35f)),
-            new CreditEntry("MADE WITH UNITY 6", "URP + Input System", "AI-assisted code", "All art and audio made by people", new Color(0.7f, 0.75f, 1f)),
         };
+
+        /// <summary>Page 3: type, tools and thanks.</summary>
+        static readonly CreditEntry[] CreditsTools =
+        {
+            new CreditEntry("ORBITRON FONT", "Matt McInerney", "SIL Open Font License 1.1", "All the text", Green),
+            new CreditEntry("MADE WITH UNITY 6", "URP + Input System", "AI-assisted code", "All art and audio made by people", new Color(0.7f, 0.75f, 1f)),
+            new CreditEntry("SPECIAL THANKS", "juggsi & kyra", "For the main music", "Go listen: juggsi - Topic on YouTube", Magenta),
+            new CreditEntry("AND YOU", "Every free-asset creator", "Thank you", "...and everyone who plays", Cyan),
+        };
+
+        public const string MainSongTitle = "NO SIGNAL 2 (SLOWED)";
+        public const string MainSongArtists = "JUGGSI & KYRA";
+        public const string MainSongUrl = "https://www.youtube.com/results?search_query=juggsi+no+signal+2+slowed";
 
         public const string GitHubUrl = "https://github.com/ayushpankaj20-tech";
 
@@ -659,7 +672,7 @@ namespace Runner
             Place(t.rectTransform, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, -24f), new Vector2(1400f, 96f));
             AddGlow(t, Magenta, 3f);
 
-            creditPages = new GameObject[2];
+            creditPages = new GameObject[3];
 
             // ---- Page 1: maker + art
             var p1 = R("Page1", card.transform);
@@ -681,21 +694,43 @@ namespace Runner
             for (int i = 0; i < CreditsArt.Length; i++)
                 CreditCard(p1, CreditsArt[i], i % 2, i / 2, -292f, 172f);
 
-            // ---- Page 2: sound, type, tools
+            // ---- Page 2: music + voice (the main track gets the big card)
             var p2 = R("Page2", card.transform);
             Place(p2, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0f, 10f), new Vector2(1440f, 660f));
             creditPages[1] = p2.gameObject;
-            var snd = Label(p2, "MUSIC,  SOUND  &  TOOLS", 34, Gold, TextAnchor.MiddleLeft, true);
-            Place(snd.rectTransform, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(14f, 0f), new Vector2(900f, 50f));
-            for (int i = 0; i < CreditsSound.Length; i++)
-                CreditCard(p2, CreditsSound[i], i % 2, i / 2, -56f, 190f);
+
+            var song = Panel(p2, new Color(0.1f, 0.02f, 0.1f, 0.98f), Magenta);
+            Place(song.rectTransform, new Vector2(0.5f, 1f), new Vector2(0.5f, 1f), new Vector2(0f, 0f), new Vector2(1420f, 220f));
+            var tag = Label(song.transform, "MAIN MUSIC", 26, Gold, TextAnchor.MiddleLeft, true);
+            Place(tag.rectTransform, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(34f, -16f), new Vector2(600f, 36f));
+            var songTitle = Label(song.transform, MainSongTitle, 56, Magenta, TextAnchor.MiddleLeft, true);
+            Place(songTitle.rectTransform, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(34f, -50f), new Vector2(1000f, 70f));
+            AddGlow(songTitle, Magenta, 2f);
+            var artists = Label(song.transform, "BY " + MainSongArtists, 44, Color.white, TextAnchor.MiddleLeft, true);
+            Place(artists.rectTransform, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(34f, -122f), new Vector2(1000f, 56f));
+            var rights = Label(song.transform, "ALL RIGHTS BELONG TO THE ARTISTS  -  MENU + RUN MUSIC", 22, new Color(0.75f, 0.8f, 0.95f), TextAnchor.MiddleLeft, true);
+            Place(rights.rectTransform, new Vector2(0f, 0f), new Vector2(0f, 0f), new Vector2(34f, 12f), new Vector2(1000f, 32f));
+            var listen = MakeButton(song.transform, "LISTEN", Gold, () => Application.OpenURL(MainSongUrl), 300f, 80f, 34);
+            Place((RectTransform)listen.transform, new Vector2(1f, 0.5f), new Vector2(1f, 0.5f), new Vector2(-36f, 0f), new Vector2(300f, 80f));
+
+            for (int i = 0; i < CreditsMusic.Length; i++)
+                CreditCard(p2, CreditsMusic[i], i % 2, i / 2, -236f, 172f);
+
+            // ---- Page 3: type, tools, thanks
+            var p3 = R("Page3", card.transform);
+            Place(p3, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0f, 10f), new Vector2(1440f, 660f));
+            creditPages[2] = p3.gameObject;
+            var tools = Label(p3, "TYPE,  TOOLS  &  THANKS", 34, Gold, TextAnchor.MiddleLeft, true);
+            Place(tools.rectTransform, new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(14f, 0f), new Vector2(900f, 50f));
+            for (int i = 0; i < CreditsTools.Length; i++)
+                CreditCard(p3, CreditsTools[i], i % 2, i / 2, -56f, 190f);
 
             // ---- Pager + back
             var prev = MakeButton(card.transform, "<", Cyan, () => ShowCreditPage(creditPage - 1), 100f, 90f, 44);
             Place((RectTransform)prev.transform, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), new Vector2(-470f, 34f), new Vector2(100f, 90f));
             var next = MakeButton(card.transform, ">", Cyan, () => ShowCreditPage(creditPage + 1), 100f, 90f, 44);
             Place((RectTransform)next.transform, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), new Vector2(-150f, 34f), new Vector2(100f, 90f));
-            creditPageLabel = Label(card.transform, "1 / 2", 36, Color.white, TextAnchor.MiddleCenter, true);
+            creditPageLabel = Label(card.transform, "1 / 3", 36, Color.white, TextAnchor.MiddleCenter, true);
             Place(creditPageLabel.rectTransform, new Vector2(0.5f, 0f), new Vector2(0.5f, 0f), new Vector2(-310f, 34f), new Vector2(200f, 90f));
 
             var back = MakeButton(card.transform, "BACK", Magenta, () => Back(Screen.Menu), 380f, 90f, 42);

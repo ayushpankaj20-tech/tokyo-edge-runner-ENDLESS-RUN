@@ -164,6 +164,11 @@ namespace Runner.EditorTools
             {
                 string line = raw.Trim();
                 if (line.StartsWith("# ")) continue; // document title
+                if (line.StartsWith("### "))
+                {
+                    sb.Append('\n').Append(line.Substring(4).Replace("★", "").Trim().ToUpperInvariant()).Append('\n');
+                    continue;
+                }
                 if (line.StartsWith("## "))
                 {
                     sb.Append("\n<b>").Append(line.Substring(3).ToUpperInvariant()).Append("</b>\n");
@@ -172,6 +177,11 @@ namespace Runner.EditorTools
                 if (line.StartsWith("|"))
                 {
                     var cells = line.Trim('|').Split('|').Select(c => c.Trim()).ToArray();
+                    if (cells.Length == 2 && cells[0].Length > 0 && !cells[0].StartsWith("---"))
+                    {
+                        sb.Append(cells[0]).Append(": ").Append(cells[1]).Append('\n'); // key / value table
+                        continue;
+                    }
                     if (cells.Length < 3 || cells[0].StartsWith("---") || cells[0] == "Status") continue;
                     if (!cells[0].Contains("✅")) continue;
                     sb.Append(string.Join("  -  ", cells.Skip(1).Where(c => c.Length > 0))).Append('\n');

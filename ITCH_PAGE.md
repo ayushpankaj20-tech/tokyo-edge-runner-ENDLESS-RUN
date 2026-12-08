@@ -42,9 +42,10 @@ through everything, and *she* appears at the end of the street - a giant hologra
 ### Credits
 A game by **Ayush Pankaj** - source code: https://github.com/ayushpankaj20-tech
 3D kit: Quaternius (CC0) · Pixel characters: CraftPix.net · Textures: ambientCG (CC0) · HDRI: Poly Haven (CC0)
+**Main music: "no signal 2 (Slowed)" by juggsi & kyra** (YouTube: *juggsi - Topic*; all rights belong to the artists) ·
+Hologram voice: short vocal clips, all rights belong to the voice's original owner ·
 Music: "Virtual Rush" by vitalezzz, "Space City" by MintoDog (OpenGameArt, CC0) · Sound effects: Kenney (CC0)
-Font: Orbitron by Matt McInerney (SIL OFL) · Extra music ("No Signal 2 (Slowed)") and the hologram voice lines were
-picked by the developer; all rights belong to their original artists · Engine: Unity 6. Full list with licences in the game's Credits screen.
+Font: Orbitron by Matt McInerney (SIL OFL) · Engine: Unity 6. Full list with licences in the game's Credits screen.
 
 ### AI disclosure
 The game's **code** was written with AI assistance (Claude). **No AI-generated art, models, textures, music or

@@ -16,7 +16,7 @@ A 3D three-lane endless runner through a rain-wet neon city at night. Made in Un
 - **Checkpoints:** at 3,000 m, 6,000 m, ... the speed eases up, you get a gold overdrive shield that smashes
   everything for 6 s, and the giant hologram girl appears at the end of the street (a little closer each time).
 - Power-ups (magnet, shield, 2X), coins in lines and arcs, four obstacle types, saved best score and coins.
-- Music: MAIN / SIDE track picker on the menu and in the pause menu; tracks fade into each other when one ends.
+- Music: main music **"no signal 2 (Slowed)" by juggsi & kyra** (all rights theirs; see CREDITS.md). MAIN / SIDE track picker on the menu and in the pause menu; tracks fade into each other when one ends.
 
 ## Controls
 
@@ -82,7 +82,7 @@ Window → General → Test Runner → **PlayMode** → Run All: 26 tests coveri
 - [x] Character appearance: three CraftPix pixel runners, the Quaternius 3D runner, the capsule
 - [x] Day 4: main menu (orbiting camera, skin picker), HUD (score, big coin counter top-right, power-up timers, pause button), pause (Esc / Android Back), game over, settings (master/music/effects volume, graphics, speed lines, FPS), credits, CC0 music + Kenney SFX, bigger coins, 26 tests
 - [x] Day 5: OSAKA + NIGHT EDGE worlds, five runners, checkpoints with overdrive shield, hologram, music picker,
-  two-page credits, balancing for long runs (autopilot soak to 9.9 km), Windows + WebGL + Android builds
+  three-page credits (big main-music card), balancing for long runs (autopilot soak to 9.9 km), Windows + WebGL + Android builds
 - [ ] Publish: GitHub repository, itch.io page, 7-min dev log video (see DEVLOG.md)
 
 ## Building from the source

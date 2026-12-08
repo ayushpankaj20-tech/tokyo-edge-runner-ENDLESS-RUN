@@ -32,6 +32,24 @@ ambientCG roughness/metalness maps: same CC0 licence, no new artwork.
 
 ## Music
 
+### ★ Main music: "no signal 2 (Slowed)" by juggsi & kyra ★
+
+| | |
+|---|---|
+| **Track** | no signal 2 (Slowed), from the release *no signal 2* |
+| **Artists** | **juggsi** & **kyra** (YouTube: *juggsi - Topic*) |
+| **Used for** | MAIN MUSIC on the menu and in runs |
+| **Rights** | All rights belong to juggsi & kyra. Used with full credit in a free, non-commercial portfolio game; not sold, not redistributed in this repository. Go listen to the original and support the artists. |
+
+### Hologram voice lines
+
+The hologram girl's short voice lines (when she appears and vanishes) are vocal clips cut from existing
+recordings. **The voice belongs to its original owner / artist, and all rights are theirs.** They are used only
+as short clips in this free, non-commercial portfolio game, are not included in this repository, and will be
+removed on request.
+
+### Free music (CC0)
+
 | Status | Track | Author / source | Licence | Used for |
 |---|---|---|---|---|
 | ✅ | Virtual Rush (loop) | vitalezzz / OpenGameArt, https://opengameart.org/content/virtual-rush | CC0 | Gameplay music |
@@ -54,8 +72,9 @@ ambientCG roughness/metalness maps: same CC0 licence, no new artwork.
 
 ## Your own music (optional)
 
-Tracks dropped into `Assets/_Project/UserMusic/` replace the menu/game music above. They are excluded from the
-public repository. If you use one in a shared build, credit the artist here.
+Tracks dropped into `Assets/_Project/UserMusic/` become the MAIN MUSIC and the hologram voice. They are excluded
+from the public repository (this is why a fresh clone plays only the CC0 music). If you use one in a shared build,
+credit the artist here, as above.
 
 ## Engine
 
