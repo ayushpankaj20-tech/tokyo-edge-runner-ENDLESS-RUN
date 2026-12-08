@@ -1,0 +1,58 @@
+TOKYO EDGE RUNNER
+An endless run through neon Tokyo at night... searching for his virtual girlfriend.
+
+Run. Dodge. Don't look back. TOKYO EDGE RUNNER is a three-lane endless runner through rain-wet neon streets. Jump the barriers, slide under the bars, switch lanes past the walls and the hover vans, and grab every coin on the way.
+
+THREE WORLDS THAT CHANGE MID-RUN
+- TOKYO: glowing windows, wet asphalt, neon signs.
+- OSAKA: a glossy skybridge high above the city, surrounded by Japanese neon signs.
+- NIGHT EDGE: the city blacks out. Only the windows and the obstacles still glow.
+Every 1,500 m a new world takes over for a while, then you're back in TOKYO.
+
+AT EVERY CHECKPOINT SHE COMES FOR YOU
+At 3,000 m, 6,000 m, 9,000 m and beyond, the speed rises, you get a gold overdrive shield that smashes through everything, and she appears at the end of the street: a giant hologram, a little closer every time.
+
+FEATURES
+- 5 runners: YANAGI, PUNK, CYBORG (animated pixel art), KAI A-P (3D) and MOG
+- Power-ups: magnet, shield, 2X score
+- Coins in lines and arcs, 4 obstacle types, saved best score and coins
+- Music picker: MAIN MUSIC / SIDE MUSIC on the menu and in the pause menu
+- Settings: volumes, graphics quality, speed lines, FPS counter
+
+CONTROLS
+- Change lane: Left / Right arrows or A / D (swipe left / right on phone)
+- Jump: Up arrow, W or Space (swipe up)
+- Slide (dive when in the air): Down arrow or S (swipe down)
+- Pause: Esc (pause button on screen, Back on Android)
+
+DOWNLOADS
+- Windows: unzip and run TokyoEdgeRunner.exe
+- Android: install the .apk (allow "install unknown apps"), Android 8.0 or newer, 64-bit
+- Browser: play above on a desktop browser
+
+CREDITS
+Game design, code and direction: Ayush Pankaj - https://github.com/ayushpankaj20-tech
+
+3D and textures
+- Cyberpunk Game Kit (skybridge platforms, props, Japanese neon signs, KAI A-P character) by Quaternius - CC0 - https://quaternius.com
+- Night facades (Facade009, Facade011, Facade013, Facade017), Asphalt031, Concrete049 by ambientCG - CC0 - https://ambientcg.com
+- Shanghai Bund HDRI (night sky and reflections) by Greg Zaal / Poly Haven - CC0 - https://polyhaven.com/a/shanghai_bund
+
+Characters
+- Free 3 Cyberpunk Sprites Pixel Art (YANAGI, PUNK, CYBORG and the hologram) by CraftPix.net - CraftPix free licence - https://craftpix.net/freebies/
+
+Music
+- "Virtual Rush" (side music in runs) by vitalezzz - CC0 - https://opengameart.org/content/virtual-rush
+- "Space City" (side music on the menu) by MintoDog - CC0 - https://opengameart.org/content/space-city
+- "No Signal 2 (Slowed)" (main music) and the hologram voice lines: all rights belong to their original artists
+
+Sound effects
+- Interface Sounds, Sci-fi Sounds, Digital Audio and Impact Sounds by Kenney - CC0 - https://kenney.nl
+
+Font
+- Orbitron by Matt McInerney - SIL Open Font License 1.1 - https://fonts.google.com/specimen/Orbitron
+
+Made with Unity 6 (Universal Render Pipeline, Input System).
+
+AI DISCLOSURE
+The game's code was written with AI assistance (Claude by Anthropic). No AI-generated art, 3D models, textures, music or sound effects were used: all of them are free assets made by people, credited above.

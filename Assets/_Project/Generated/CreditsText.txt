@@ -1,0 +1,37 @@
+TOKYO EDGE RUNNER: a 3D endless runner by Ayush Pankaj, https://github.com/ayushpankaj20-tech
+All art, audio and fonts are free third-party assets made by people (no AI-generated art, models,
+textures, music or sound). Code was written with AI assistance (see README, "AI disclosure").
+
+<b>3D, TEXTURES AND LIGHTING</b>
+Shanghai Bund (HDRI)  -  Greg Zaal / Poly Haven, https://polyhaven.com/a/shanghai_bund  -  CC0  -  Night sky + reflections
+Asphalt031  -  ambientCG, https://ambientcg.com  -  CC0  -  Wet road
+Facade009, Facade011, Facade013, Facade017 (night facades)  -  ambientCG  -  CC0  -  Building fronts
+Concrete049  -  ambientCG  -  CC0  -  Sidewalks, barriers
+Cyberpunk Game Kit (platforms, props, signs, character)  -  Quaternius, https://quaternius.com  -  CC0  -  OSAKA skybridge world, Japanese neon signs, KAI 3D runner
+
+<b>CHARACTERS</b>
+Free 3 Cyberpunk Sprites Pixel Art (Biker, Punk, Cyborg)  -  CraftPix.net, https://craftpix.net/freebies/ ("Free 3 Cyberpunk Sprites Pixel Art")  -  CraftPix free licence (https://craftpix.net/file-licenses/): use in games allowed, attribution not required, no redistribution of the source files  -  BIKER, PUNK and CYBORG runners
+The CraftPix sprite sheets are not included in the public source repository (licence: no redistribution).
+Download them from the link above into Assets/_Project/ThirdParty/Characters/CyberpunkPixel/ to build the pixel runners.
+Smoothness maps (Generated/Textures/*_MetallicSmoothness.png) are computed by the editor builder from the
+ambientCG roughness/metalness maps: same CC0 licence, no new artwork.
+
+<b>MUSIC</b>
+Virtual Rush (loop)  -  vitalezzz / OpenGameArt, https://opengameart.org/content/virtual-rush  -  CC0  -  Gameplay music
+Space City  -  MintoDog / OpenGameArt, https://opengameart.org/content/space-city  -  CC0  -  Menu music
+
+<b>SOUND EFFECTS</b>
+Interface Sounds  -  Kenney, https://kenney.nl/assets/interface-sounds  -  CC0  -  Button clicks, lane-change swipe (maximize/minimize_003)
+Sci-fi Sounds  -  Kenney, https://kenney.nl/assets/sci-fi-sounds  -  CC0  -  Power-ups, shield, hit, world change (forceField_000)
+Digital Audio  -  Kenney, https://kenney.nl/assets/digital-audio  -  CC0  -  Coin pickup
+Impact Sounds  -  Kenney, https://kenney.nl (Impact Sounds)  -  CC0  -  Landing, crash
+
+<b>FONTS</b>
+Orbitron  -  Matt McInerney / Google Fonts, https://fonts.google.com/specimen/Orbitron  -  SIL Open Font License 1.1
+
+<b>YOUR OWN MUSIC (OPTIONAL)</b>
+Tracks dropped into Assets/_Project/UserMusic/ replace the menu/game music above. They are excluded from the
+public repository. If you use one in a shared build, credit the artist here.
+
+<b>ENGINE</b>
+Made with Unity 6 (Universal Render Pipeline, Input System).
